@@ -136,7 +136,7 @@ export const StaticData = {
         content:
           "IMS: Your one-stop destination for premium furniture and home decor. Explore a curated marketplace of quality furnishings.",
         image: "/imsMockup.png",
-        url: "https://4bims.fourbit.io/",
+        url: "https://4bims.fourbitit.com/",
       },
       {
         title: "Woofmeets",
@@ -153,7 +153,7 @@ export const StaticData = {
         content: "Elev3n: Elevate Your Healing Journey.",
         stacks: "Stacks: NextJS, Express JS, Postgres, AWS",
         image: "/elev3nMockup.png",
-        url: "https://elev3n.fourbit.io",
+        url: "https://elev3n.fourbitit.com",
       },
       {
         title: "Better Return",

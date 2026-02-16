@@ -27,7 +27,7 @@ export default function RootLayout({ children }) {
         />
 
         {/* Facebook Meta Tags */}
-        <meta property="og:url" content="https://fourbit.io" />
+        <meta property="og:url" content="https://fourbitit.com" />
         <meta property="og:type" content="website" />
         <meta
           property="og:title"
@@ -44,8 +44,8 @@ export default function RootLayout({ children }) {
 
         {/* Twitter Meta Tags */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta property="twitter:domain" content="fourbit.io" />
-        <meta property="twitter:url" content="https://fourbit.io" />
+        <meta property="twitter:domain" content="fourbitit.com" />
+        <meta property="twitter:url" content="https://fourbitit.com" />
         <meta
           name="twitter:title"
           content="Fourbit | Where Creativity Meets Code."

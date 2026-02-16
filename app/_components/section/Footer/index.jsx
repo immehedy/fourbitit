@@ -37,7 +37,7 @@ const Footer = () => {
           <a
             target="_blank"
             aria-label="Send us query through mail."
-            href="mailto:info@fourbit.io">
+            href="mailto:info@fourbitit.com">
             <MailIcon className="text-gray-400" />
           </a>
           <a

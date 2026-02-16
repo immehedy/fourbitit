@@ -20,10 +20,10 @@ const TalkToUs = () => {
             <Send size={width < 1024 ? 20 : 30} className="text-gray-400" />
             <a
               target="_blank"
-              href="mailto:contact@fourbit.io"
+              href="mailto:info@fourbitit.com"
               className="text-lg md:text-xl lg:text-2xl">
               {" "}
-              contact@fourbit.io
+              info@fourbitit.com
             </a>
           </div>
         </div>

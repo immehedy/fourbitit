@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 
 const MvpHero = () => {
-  let contactLink = "mailto:contact@fourbit.io";
+  let contactLink = "mailto:info@fourbitit.com";
   useEffect(() => {
     contactLink = process.env.NEXT_PUBLIC_CONTACT_FORM;
   }, [process.env.NEXT_PUBLIC_CONTACT_FORM]);
